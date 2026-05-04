@@ -1,0 +1,8 @@
+{
+  "name": "AHA Caption Studio",
+  "description": "AI-powered video captioning and translation tool using Gemini 2.5 Flash. Upload a video, auto-generate subtitles, translate, and export SRT.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
